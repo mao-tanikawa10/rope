@@ -563,9 +563,13 @@
   position: fixed;
   z-index: 1;
   display: flex;
-  width: 95%;
   justify-content: space-between;
   align-items: center;
+  width: 100%;
+  max-width: 1440px;
+  padding: 12px 0;
+  color: #fff;
+  background-color: #000;
   .nav-menu {
     display: flex;
     justify-content: space-between;
@@ -657,7 +661,7 @@
 /* 1100px以下に適用されるCSS（タブレット用） */
 @media screen and (max-width: 1100px) {
   .hero {
-    height: 505px;
+    height: 100vh;
     .hero-logo {
       width: 172px;
       height: 66px;
