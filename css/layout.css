@@ -1,0 +1,155 @@
+.l-main {
+  width: 100%;
+}
+
+.l-hero {
+  display: flex;
+  justify-content: center;
+}
+
+.l-publish {
+  padding: 60px;
+}
+
+.l-intro {
+  display: flex;
+  justify-content: center;
+  padding-top: 200px;
+}
+
+.l-story {
+  display: flex;
+  justify-content: center;
+  padding-top: 200px;
+}
+
+.l-director {
+  margin-top: 128px;
+  max-width: 1080px;
+}
+
+.l-director_comment {
+  margin-top: 32px;
+}
+
+.l-cast_staff {
+  display: flex;
+  justify-content: center;
+  padding-top: 200px;
+}
+
+.l-cast_list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  max-width: 1080px;
+  margin: 64px auto 0;
+  padding: 0;
+}
+
+.l-staff {
+  margin: 64px auto 0;
+  max-width: 1080px;
+}
+
+.l-staff_member {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.l-staff_member--top {
+  justify-content: center;
+  > li {
+    min-width: 280px;
+  }
+  > li:first-child {
+    margin-top: 0;
+  }
+}
+
+.l-staff_member--bottom {
+  justify-content: center;
+  > li {
+    margin-top: 40px;
+    width: 180px;
+  }
+}
+
+.l-gallery {
+  padding-top: 200px;
+}
+
+.l-theater {
+  padding-top: 200px;
+}
+
+.l-news {
+  padding-top: 200px;
+}
+
+.l-footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 200px;
+}
+
+@media screen and (max-width: 1100px) {
+  .l-nominate {
+    flex-flow: column;
+    width: 274.5px;
+    margin: 32px auto 0;
+  }
+
+  .l-intro {
+    padding-top: 105px;
+  }
+
+  .l-story {
+    padding-top: 105px;
+  }
+
+  .l-cast_staff {
+    padding-top: 105px;
+  }
+
+  .l-cast {
+    padding: 0 32px;
+  }
+
+  .l-cast_list {
+    justify-content: center;
+  }
+
+  .l-staff_member--top {
+    justify-content: center;
+    flex-flow: column;
+    > li {
+      margin-top: 40px;
+      min-width: 280px;
+    }
+  }
+
+  .l-staff_member--bottom {
+    justify-content: center;
+    > li {
+      margin-top: 40px;
+      width: 137px;
+    }
+  }
+
+  .l-gallery {
+    padding-top: 105px;
+  }
+
+  .l-theater {
+    padding-top: 105px;
+  }
+
+  .l-news {
+    padding-top: 105px;
+  }
+
+  .l-footer {
+    margin-top: 80px;
+  }
+}
